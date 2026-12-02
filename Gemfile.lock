@@ -431,9 +431,10 @@ GEM
     omniauth-rails_csrf_protection (2.0.1)
       actionpack (>= 4.2)
       omniauth (~> 2.0)
-    omniauth_openid_connect (0.8.0)
+    omniauth_openid_connect (0.8.1)
       omniauth (>= 1.9, < 3)
       openid_connect (~> 2.2)
+      ostruct (~> 0.6.3)
     open3 (0.3.1)
     openid_connect (2.5.0)
       activemodel
@@ -957,7 +958,7 @@ GEM
     xpath (3.2.0)
       nokogiri (~> 1.8)
     yaml (0.4.0)
-    yard (0.9.45)
+    yard (0.9.46)
     yell (2.2.2)
     zeitwerk (2.8.3)
 
