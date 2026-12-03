@@ -810,7 +810,7 @@ GEM
     ruby-progressbar (1.13.0)
     rubytree (2.2.3)
       json (>= 2.21.2, < 4)
-    rubyzip (3.7.0)
+    rubyzip (3.7.1)
     sass-rails (6.0.0)
       sassc-rails (~> 2.1, >= 2.1.1)
     sassc (2.4.0)
