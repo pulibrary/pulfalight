@@ -32,22 +32,22 @@ jobs:
       # Restore bundle cache
       - restore_cache:
           keys:
-            - pulfalight-{{ checksum "Gemfile.lock" }}-{{ checksum "pnpm.lock.yaml" }}
+            - pulfalight-{{ checksum "Gemfile.lock" }}-{{ checksum "pnpm-lock.yaml" }}
       - run: sudo apt update && sudo apt install postgresql-client
       - run: gem install bundler -v '2.6.9'
       - run: bundle config set path 'vendor/bundle'
       - run: bundle install
       - save_cache:
-          key: pulfalight-{{ checksum "Gemfile.lock" }}-{{ checksum "pnpm.lock.yaml" }}
+          key: pulfalight-{{ checksum "Gemfile.lock" }}-{{ checksum "pnpm-lock.yaml" }}
           paths:
             - ./vendor/bundle
       - run:
           name: Install NPM Dependencies via pnpm
-          command: pnpm install --ignore-scripts
+          command: pnpm install --frozen-lockfile --ignore-scripts 
       # Store pnpm cache
       - save_cache:
           name: Save pnpm Package Cache
-          key: pulfalight-pnpm-{{ checksum "pnpm.lock.yaml" }}
+          key: pulfalight-pnpm-{{ checksum "pnpm-lock.yaml" }}
           paths:
             - ~/.local/share/pnpm/store
       - persist_to_workspace:
@@ -68,7 +68,7 @@ jobs:
       - run: bundle config set path 'vendor/bundle'
       - run: bundle install
       - save_cache:
-          key: pulfalight-{{ checksum "Gemfile.lock" }}-{{ checksum "pnpm.lock.yaml" }}
+          key: pulfalight-{{ checksum "Gemfile.lock" }}-{{ checksum "pnpm-lock.yaml" }}
           paths:
             - ./vendor/bundle
       # Lint ruby
@@ -136,7 +136,7 @@ jobs:
       - run: bundle config set path 'vendor/bundle'
       - run: bundle install
       - save_cache:
-          key: pulfalight-{{ checksum "Gemfile.lock" }}-{{ checksum "pnpm.lock.yaml" }}
+          key: pulfalight-{{ checksum "Gemfile.lock" }}-{{ checksum "pnpm-lock.yaml" }}
           paths:
             - ./vendor/bundle
 
