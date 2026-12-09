@@ -9,7 +9,8 @@
     "bundler",
     "nodenv",
     "npm",
-    "github-actions"
+    "github-actions",
+    "circleci"
   ],
   "lockFileMaintenance": {
     "enabled": true,
