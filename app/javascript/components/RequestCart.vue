@@ -529,7 +529,6 @@ export default {
 }
 .panel {
   @include style.reset;
-  @include style.stack-space(style.$space-base);
   padding-left: 0.8rem;
   padding-right: 0.8rem;
   padding-top: 0.8rem;

@@ -1,6 +1,6 @@
 <template>
   <table border="1px" :class="['lux-data-table']">
-    <caption>
+    <caption class="lux-stack">
       {{
         caption
       }}
@@ -292,7 +292,7 @@ export default {
   border-bottom: none;
 
   caption {
-    @include style.stack-space(style.$space-base);
+    --lux-stack-space: var(--space-base);
     display: table-caption;
     text-align: left;
     @include style.responsive-font(
