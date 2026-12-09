@@ -12,6 +12,7 @@
     "github-actions",
     "circleci"
   ],
+  "timezone": "America/New_York",
   "lockFileMaintenance": {
     "enabled": true,
     "automerge": true,
