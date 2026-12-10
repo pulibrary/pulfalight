@@ -15,8 +15,8 @@ importers:
         specifier: ^4.0.0
         version: 4.1.0
       lux-design-system:
-        specifier: 7.16.0
-        version: 7.16.0(@popperjs/core@2.11.8)(@types/sortablejs@1.15.9)(vue@3.5.47)
+        specifier: 7.17.0
+        version: 7.17.0(@popperjs/core@2.11.8)(@types/sortablejs@1.15.9)(vue@3.5.47)
       postcss-import:
         specifier: ^17.0.0
         version: 17.0.1(postcss@8.5.34)
@@ -1650,8 +1650,8 @@ packages:
     resolution: {integrity: sha512-B8nJCTi8JuSaDBg0tBdnImV6j5O2CXaqKfdj24ZTCFbyivN8KZ2Z+RL3aHjwJAfLutD9cNnObG4SIgW4gMufiw==}
     engines: {node: 20 || >=22}
 
-  lux-design-system@7.16.0:
-    resolution: {integrity: sha512-xhtUvb+PryAKNZ1Vp9HFJJEkNEaakxJUR19BHyNIyhXmEIw5xEiC3HkZ8r09Q532eUYP4zjyJZWGyij2MLdCxg==}
+  lux-design-system@7.17.0:
+    resolution: {integrity: sha512-YEqwdrGB1njUV142GILd+zvJw2PxdDzr9Z3nSnffkaRd44F+uLomlU3VWgbM/tHzX5j5mhkYbgGoGeantK7x1Q==}
 
   lz-string@1.5.0:
     resolution: {integrity: sha512-h5bgJWpxJNswbU7qCrV0tIKQCaS3blPDrqKWx+QxzuzL1zGUzij9XCWLrSLsJPu5t+eWA/ycetzYAO5IOMcWAQ==}
@@ -4257,7 +4257,7 @@ snapshots:
 
   lru-cache@11.5.4: {}
 
-  lux-design-system@7.16.0(@popperjs/core@2.11.8)(@types/sortablejs@1.15.9)(vue@3.5.47):
+  lux-design-system@7.17.0(@popperjs/core@2.11.8)(@types/sortablejs@1.15.9)(vue@3.5.47):
     dependencies:
       core-js: 3.51.0
       register-service-worker: 1.7.2
