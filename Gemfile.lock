@@ -761,7 +761,7 @@ GEM
       railties (>= 7.0)
     reverse_markdown (2.1.1)
       nokogiri
-    rexml (3.4.5)
+    rexml (3.4.6)
     rsolr (3.0.0)
       builder (>= 2.1.2)
       faraday (>= 1.0, < 3)
