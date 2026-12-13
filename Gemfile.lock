@@ -234,7 +234,7 @@ GEM
     factory_bot_rails (6.5.1)
       factory_bot (~> 6.5)
       railties (>= 6.1.0)
-    faraday (2.15.1)
+    faraday (2.16.0)
       faraday-net_http (>= 2.0, < 3.6)
       json
       logger
@@ -761,7 +761,7 @@ GEM
       railties (>= 7.0)
     reverse_markdown (2.1.1)
       nokogiri
-    rexml (3.4.6)
+    rexml (3.4.7)
     rsolr (3.0.0)
       builder (>= 2.1.2)
       faraday (>= 1.0, < 3)
