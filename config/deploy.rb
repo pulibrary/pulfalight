@@ -109,6 +109,15 @@ namespace :application do
 end
 
 namespace :deploy do
+  desc "Run rake pnpm install"
+  task :pnpm_install do
+    on roles(:web, :worker) do
+      within release_path do
+        execute("cd #{release_path} && corepack pnpm install --frozen-lockfile")
+      end
+    end
+  end
+  
   desc "Generate the crontab tasks using Whenever"
   task :whenever do
     on roles(:db) do |host|
