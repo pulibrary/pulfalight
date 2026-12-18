@@ -32,6 +32,7 @@ set :linked_dirs, fetch(:linked_dirs, []).push("log", "vendor/bundle", "public/u
 
 # Default value for default_env is {}
 # set :default_env, { path: "/opt/ruby/bin:$PATH" }
+set :default_env, { "VITE_RUBY_SKIP_ASSETS_PRECOMPILE_INSTALL" => "true" }
 
 # Default value for local_user is ENV['USER']
 # set :local_user, -> { `git config user.name`.chomp }
@@ -108,6 +109,15 @@ namespace :application do
 end
 
 namespace :deploy do
+  desc "Run rake pnpm install"
+  task :pnpm_install do
+    on roles(:web, :worker) do
+      within release_path do
+        execute("cd #{release_path} && corepack pnpm install --frozen-lockfile")
+      end
+    end
+  end
+
   desc "Generate the crontab tasks using Whenever"
   task :whenever do
     on roles(:db) do |host|
@@ -122,4 +132,5 @@ after "deploy:reverted", "sidekiq:restart"
 after "deploy:starting", "sidekiq:quiet"
 after "deploy:published", "sidekiq:restart"
 after "deploy:published", "robots_txt"
+before "deploy:assets:precompile", "deploy:pnpm_install"
 before "deploy:assets:precompile", "deploy:whenever"

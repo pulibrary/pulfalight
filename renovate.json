@@ -9,11 +9,13 @@
     "bundler",
     "nodenv",
     "npm",
-    "github-actions"
+    "github-actions",
+    "circleci"
   ],
+  "timezone": "America/New_York",
   "lockFileMaintenance": {
     "enabled": true,
-    "automerge": false,
+    "automerge": true,
     "minimumReleaseAge": null,
     "schedule": [
       "* 20-23 * * 1"

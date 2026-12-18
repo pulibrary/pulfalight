@@ -1,7 +1,7 @@
 version: 2.1
 orbs:
   browser-tools: circleci/browser-tools@1.4.8
-  node: circleci/node@5.0.2
+  node: circleci/node@7.3.0
 jobs:
   build:
     working_directory: ~/pulfalight
@@ -21,8 +21,8 @@ jobs:
           name: Check install
       - checkout
       - node/install:
-          install-yarn: true
-          node-version: '24.16.0'
+          install-pnpm: true
+          node-version: '26.14.0'
       - run:
           name: Check current version of node
           command: node -v
@@ -32,24 +32,24 @@ jobs:
       # Restore bundle cache
       - restore_cache:
           keys:
-            - pulfalight-{{ checksum "Gemfile.lock" }}-{{ checksum "yarn.lock" }}
+            - pulfalight-{{ checksum "Gemfile.lock" }}-{{ checksum "pnpm-lock.yaml" }}
       - run: sudo apt update && sudo apt install postgresql-client
       - run: gem install bundler -v '2.6.9'
       - run: bundle config set path 'vendor/bundle'
       - run: bundle install
       - save_cache:
-          key: pulfalight-{{ checksum "Gemfile.lock" }}-{{ checksum "yarn.lock" }}
+          key: pulfalight-{{ checksum "Gemfile.lock" }}-{{ checksum "pnpm-lock.yaml" }}
           paths:
             - ./vendor/bundle
       - run:
-          name: Install NPM Dependencies via Yarn
-          command: yarn install --ignore-scripts
-      # Store yarn cache
+          name: Install NPM Dependencies via pnpm
+          command: pnpm install --frozen-lockfile --ignore-scripts 
+      # Store pnpm cache
       - save_cache:
-          name: Save Yarn Package Cache
-          key: pulfalight-yarn-{{ checksum "yarn.lock" }}
+          name: Save pnpm Package Cache
+          key: pulfalight-pnpm-{{ checksum "pnpm-lock.yaml" }}
           paths:
-            - ~/.cache/yarn
+            - ~/.local/share/pnpm/store
       - persist_to_workspace:
           root: '~/pulfalight'
           paths: '*'
@@ -68,7 +68,7 @@ jobs:
       - run: bundle config set path 'vendor/bundle'
       - run: bundle install
       - save_cache:
-          key: pulfalight-{{ checksum "Gemfile.lock" }}-{{ checksum "yarn.lock" }}
+          key: pulfalight-{{ checksum "Gemfile.lock" }}-{{ checksum "pnpm-lock.yaml" }}
           paths:
             - ./vendor/bundle
       # Lint ruby
@@ -76,7 +76,7 @@ jobs:
           name: Run rubocop
           command: PARALLEL_PROCESSOR_COUNT=2 bundle exec rake rubocop
       # Lint javascript
-      - run: yarn lint
+      - run: pnpm lint
 
   test:
     working_directory: ~/pulfalight
@@ -127,8 +127,8 @@ jobs:
             curl -H 'Content-type: application/json' http://solr:SolrRocks@127.0.0.1:8984/api/collections/  -d '{"name": "pulfalight-core-test", "config": "pulfalight", "numShards": 1}'
       - run: gem install bundler -v '2.6.9'
       - node/install:
-          install-yarn: true
-          node-version: '24.16.0'
+          install-pnpm: true
+          node-version: '26.14.0'
       - run: node --version
       - run:
           name: Check current version of node
@@ -136,7 +136,7 @@ jobs:
       - run: bundle config set path 'vendor/bundle'
       - run: bundle install
       - save_cache:
-          key: pulfalight-{{ checksum "Gemfile.lock" }}-{{ checksum "yarn.lock" }}
+          key: pulfalight-{{ checksum "Gemfile.lock" }}-{{ checksum "pnpm-lock.yaml" }}
           paths:
             - ./vendor/bundle
 
@@ -150,7 +150,7 @@ jobs:
           command: bundle exec rspec
       - run:
           name: Run JS unit tests
-          command: bundle exec yarn test --passWithNoTests
+          command: bundle exec pnpm test --passWithNoTests
       - store_artifacts:
           path: coverage
           destination: coverage
