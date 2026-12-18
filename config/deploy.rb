@@ -117,7 +117,7 @@ namespace :deploy do
       end
     end
   end
-  
+
   desc "Generate the crontab tasks using Whenever"
   task :whenever do
     on roles(:db) do |host|
@@ -133,3 +133,4 @@ after "deploy:starting", "sidekiq:quiet"
 after "deploy:published", "sidekiq:restart"
 after "deploy:published", "robots_txt"
 before "deploy:assets:precompile", "deploy:pnpm_install"
+before "deploy:assets:precompile", "deploy:whenever"
