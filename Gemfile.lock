@@ -419,7 +419,7 @@ GEM
       racc (~> 1.4)
     nokogiri (1.19.7-x86_64-linux-musl)
       racc (~> 1.4)
-    omniauth (2.4.2)
+    omniauth (2.4.3)
       hashie (>= 3.5.2)
       logger
       rack (>= 2.2.8)
@@ -761,7 +761,7 @@ GEM
       railties (>= 7.0)
     reverse_markdown (2.1.1)
       nokogiri
-    rexml (3.4.7)
+    rexml (3.4.8)
     rsolr (3.0.0)
       builder (>= 2.1.2)
       faraday (>= 1.0, < 3)
@@ -1013,7 +1013,7 @@ DEPENDENCIES
   jquery-rails
   listen
   msgpack
-  omniauth (= 2.4.2)
+  omniauth (= 2.4.3)
   omniauth-cas (= 3.0.2)
   omniauth-rails_csrf_protection
   omniauth_openid_connect
