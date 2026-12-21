@@ -188,8 +188,8 @@ importers:
         specifier: ^17.0.0
         version: 17.0.1(postcss@8.5.34)
       sass:
-        specifier: ^1.74.1
-        version: 1.108.2
+        specifier: ^2.0.0
+        version: 2.1.0
       serialize-javascript:
         specifier: ^7.0.5
         version: 7.1.5
@@ -208,13 +208,13 @@ importers:
     devDependencies:
       '@testing-library/jest-dom':
         specifier: ^7.0.0
-        version: 7.0.1(@testing-library/dom@10.4.2)(vitest@4.1.12(@types/node@26.6.11)(happy-dom@21.0.4)(vite@8.4.1(@types/node@26.6.11)(sass@1.108.2)(terser@5.51.4)))
+        version: 7.0.1(@testing-library/dom@10.4.2)(vitest@4.1.12(@types/node@26.6.11)(happy-dom@21.0.4)(vite@8.4.1(@types/node@26.6.11)(sass@2.1.0)(terser@5.51.4)))
       '@testing-library/vue':
         specifier: ^8.0.3
         version: 8.1.0(@vue/compiler-dom@3.5.47)(@vue/compiler-sfc@3.5.47)(@vue/server-renderer@3.5.47)(vue@3.5.47)
       '@vitejs/plugin-vue':
         specifier: ^6.0.0
-        version: 6.1.1(vite@8.4.1(@types/node@26.6.11)(sass@1.108.2)(terser@5.51.4))(vue@3.5.47)
+        version: 6.1.1(vite@8.4.1(@types/node@26.6.11)(sass@2.1.0)(terser@5.51.4))(vue@3.5.47)
       '@vue/test-utils':
         specifier: ^2.6.0
         version: 2.6.0(@vue/compiler-dom@3.5.47)(@vue/server-renderer@3.5.47)(vue@3.5.47)
@@ -235,13 +235,13 @@ importers:
         version: 17.1.2(supports-color@8.1.1)
       vite:
         specifier: ^8.0.0
-        version: 8.4.1(@types/node@26.6.11)(sass@1.108.2)(terser@5.51.4)
+        version: 8.4.1(@types/node@26.6.11)(sass@2.1.0)(terser@5.51.4)
       vite-plugin-ruby:
         specifier: ^5.2.5
-        version: 5.2.6(vite@8.4.1(@types/node@26.6.11)(sass@1.108.2)(terser@5.51.4))
+        version: 5.2.6(vite@8.4.1(@types/node@26.6.11)(sass@2.1.0)(terser@5.51.4))
       vitest:
         specifier: ^4.1.0
-        version: 4.1.12(@types/node@26.6.11)(happy-dom@21.0.4)(vite@8.4.1(@types/node@26.6.11)(sass@1.108.2)(terser@5.51.4))
+        version: 4.1.12(@types/node@26.6.11)(happy-dom@21.0.4)(vite@8.4.1(@types/node@26.6.11)(sass@2.1.0)(terser@5.51.4))
       vue-eslint-parser:
         specifier: ^10.4.1
         version: 10.5.1(eslint@8.57.1(supports-color@8.1.1))(supports-color@8.1.1)
@@ -2191,8 +2191,8 @@ packages:
     resolution: {integrity: sha512-b3rppTKm9T+PsVCBEOUR46GWI7fdOs00VKZ1+9c1EWDaDMvjQc6tUwuFyIprgGgTcWoVHSKrU8H31ZHA2e0RHA==}
     engines: {node: '>=10'}
 
-  sass@1.108.2:
-    resolution: {integrity: sha512-kugK8djotnG9HQRPTOf36asKYlxg8rWWsNLYHOgWDIVOiZQqlRfKBgF4XXM6kfw146kIDMvm57B4GIkvDSyTzA==}
+  sass@2.1.0:
+    resolution: {integrity: sha512-H7D6hisn2FtUX4w4wWIuhphVdr9ApcPD6Cn1K6ts/leVtOSUtnT03ZcBGhTHTEy3F6nkF6hQiLWSyP5Slx1l1Q==}
     engines: {node: '>=20.19.0'}
     hasBin: true
 
@@ -2930,7 +2930,7 @@ snapshots:
       lz-string: 1.5.0
       pretty-format: 27.5.1
 
-  '@testing-library/jest-dom@7.0.1(@testing-library/dom@10.4.2)(vitest@4.1.12(@types/node@26.6.11)(happy-dom@21.0.4)(vite@8.4.1(@types/node@26.6.11)(sass@1.108.2)(terser@5.51.4)))':
+  '@testing-library/jest-dom@7.0.1(@testing-library/dom@10.4.2)(vitest@4.1.12(@types/node@26.6.11)(happy-dom@21.0.4)(vite@8.4.1(@types/node@26.6.11)(sass@2.1.0)(terser@5.51.4)))':
     dependencies:
       '@adobe/css-tools': 4.5.0
       '@testing-library/dom': 10.4.2
@@ -2940,7 +2940,7 @@ snapshots:
       picocolors: 1.1.1
       redent: 3.0.0
     optionalDependencies:
-      vitest: 4.1.12(@types/node@26.6.11)(happy-dom@21.0.4)(vite@8.4.1(@types/node@26.6.11)(sass@1.108.2)(terser@5.51.4))
+      vitest: 4.1.12(@types/node@26.6.11)(happy-dom@21.0.4)(vite@8.4.1(@types/node@26.6.11)(sass@2.1.0)(terser@5.51.4))
 
   '@testing-library/vue@8.1.0(@vue/compiler-dom@3.5.47)(@vue/compiler-sfc@3.5.47)(@vue/server-renderer@3.5.47)(vue@3.5.47)':
     dependencies:
@@ -2991,10 +2991,10 @@ snapshots:
 
   '@ungap/structured-clone@1.4.0': {}
 
-  '@vitejs/plugin-vue@6.1.1(vite@8.4.1(@types/node@26.6.11)(sass@1.108.2)(terser@5.51.4))(vue@3.5.47)':
+  '@vitejs/plugin-vue@6.1.1(vite@8.4.1(@types/node@26.6.11)(sass@2.1.0)(terser@5.51.4))(vue@3.5.47)':
     dependencies:
       '@rolldown/pluginutils': 1.1.1
-      vite: 8.4.1(@types/node@26.6.11)(sass@1.108.2)(terser@5.51.4)
+      vite: 8.4.1(@types/node@26.6.11)(sass@2.1.0)(terser@5.51.4)
       vue: 3.5.47
 
   '@vitest/expect@4.1.12':
@@ -3006,13 +3006,13 @@ snapshots:
       chai: 6.3.0
       tinyrainbow: 3.2.0
 
-  '@vitest/mocker@4.1.12(vite@8.4.1(@types/node@26.6.11)(sass@1.108.2)(terser@5.51.4))':
+  '@vitest/mocker@4.1.12(vite@8.4.1(@types/node@26.6.11)(sass@2.1.0)(terser@5.51.4))':
     dependencies:
       '@vitest/spy': 4.1.12
       estree-walker: 3.0.3
       magic-string: 0.30.21
     optionalDependencies:
-      vite: 8.4.1(@types/node@26.6.11)(sass@1.108.2)(terser@5.51.4)
+      vite: 8.4.1(@types/node@26.6.11)(sass@2.1.0)(terser@5.51.4)
 
   '@vitest/pretty-format@4.1.12':
     dependencies:
@@ -4758,7 +4758,7 @@ snapshots:
 
   safe-stable-stringify@2.5.0: {}
 
-  sass@1.108.2:
+  sass@2.1.0:
     dependencies:
       chokidar: 5.0.0
       immutable: 5.2.1
@@ -5080,13 +5080,13 @@ snapshots:
 
   version-guard@1.1.3: {}
 
-  vite-plugin-ruby@5.2.6(vite@8.4.1(@types/node@26.6.11)(sass@1.108.2)(terser@5.51.4)):
+  vite-plugin-ruby@5.2.6(vite@8.4.1(@types/node@26.6.11)(sass@2.1.0)(terser@5.51.4)):
     dependencies:
       obug: 2.2.1
       tinyglobby: 0.2.17
-      vite: 8.4.1(@types/node@26.6.11)(sass@1.108.2)(terser@5.51.4)
+      vite: 8.4.1(@types/node@26.6.11)(sass@2.1.0)(terser@5.51.4)
 
-  vite@8.4.1(@types/node@26.6.11)(sass@1.108.2)(terser@5.51.4):
+  vite@8.4.1(@types/node@26.6.11)(sass@2.1.0)(terser@5.51.4):
     dependencies:
       lightningcss: 1.33.0
       picomatch: 4.0.7
@@ -5097,13 +5097,13 @@ snapshots:
       '@types/node': 26.6.11
       fsevents: 2.3.3
       napi-windows-process-start-time: 0.1.0
-      sass: 1.108.2
+      sass: 2.1.0
       terser: 5.51.4
 
-  vitest@4.1.12(@types/node@26.6.11)(happy-dom@21.0.4)(vite@8.4.1(@types/node@26.6.11)(sass@1.108.2)(terser@5.51.4)):
+  vitest@4.1.12(@types/node@26.6.11)(happy-dom@21.0.4)(vite@8.4.1(@types/node@26.6.11)(sass@2.1.0)(terser@5.51.4)):
     dependencies:
       '@vitest/expect': 4.1.12
-      '@vitest/mocker': 4.1.12(vite@8.4.1(@types/node@26.6.11)(sass@1.108.2)(terser@5.51.4))
+      '@vitest/mocker': 4.1.12(vite@8.4.1(@types/node@26.6.11)(sass@2.1.0)(terser@5.51.4))
       '@vitest/pretty-format': 4.1.12
       '@vitest/runner': 4.1.12
       '@vitest/snapshot': 4.1.12
@@ -5120,7 +5120,7 @@ snapshots:
       tinyexec: 1.4.0
       tinyglobby: 0.2.17
       tinyrainbow: 3.2.0
-      vite: 8.4.1(@types/node@26.6.11)(sass@1.108.2)(terser@5.51.4)
+      vite: 8.4.1(@types/node@26.6.11)(sass@2.1.0)(terser@5.51.4)
       why-is-node-running: 2.3.0
     optionalDependencies:
       '@types/node': 26.6.11
