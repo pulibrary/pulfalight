@@ -1,13 +1,13 @@
 version: 2.1
 orbs:
-  browser-tools: circleci/browser-tools@1.4.8
+  browser-tools: circleci/browser-tools@1.5.3
   node: circleci/node@7.3.0
 jobs:
   build:
     working_directory: ~/pulfalight
     # Primary command image where all commands run
     docker:
-      - image: cimg/ruby:3.4.12-browsers
+      - image: cimg/ruby:3.4.13-browsers
         environment:
           RAILS_ENV: test
     resource_class: large
@@ -58,7 +58,7 @@ jobs:
     working_directory: ~/pulfalight
     # Primary command image where all commands run
     docker:
-      - image: cimg/ruby:3.4.12-browsers
+      - image: cimg/ruby:3.4.13-browsers
         environment:
           RAILS_ENV: test
     steps:
@@ -82,14 +82,14 @@ jobs:
     working_directory: ~/pulfalight
     # Primary command image where all commands run
     docker:
-      - image: cimg/ruby:3.4.12-browsers
+      - image: cimg/ruby:3.4.13-browsers
         environment:
           RAILS_ENV: test
           PULFALIGHT_DB_HOST: localhost
           PULFALIGHT_DB_USERNAME: pulfalight
           PULFALIGHT_DB_PASSWORD: pulfalight
           SOLR_URL: http://solr:SolrRocks@localhost:8984/solr/pulfalight-core-test
-      - image: zookeeper:3.4
+      - image: zookeeper:3.10
       - image: postgres:15
         environment:
           POSTGRES_USER: pulfalight
