@@ -1,6 +1,7 @@
 {
   "name": "pulfalight",
   "private": true,
+  "packageManager": "pnpm@12.22.0",
   "dependencies": {
     "core-js": "^3.36.1",
     "jquery": "^4.0.0",
@@ -17,6 +18,7 @@
     "@testing-library/jest-dom": "^7.0.0",
     "@testing-library/vue": "^8.0.3",
     "@vitejs/plugin-vue": "^6.0.0",
+    "@vue/test-utils": "^2.6.0",
     "eslint-plugin-vue": "^10.0.0",
     "flush-promises": "^1.0.2",
     "happy-dom": "^21.0.0",

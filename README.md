@@ -16,7 +16,7 @@ This is an implementation of ArcLight being implemented as a replacement for the
 ```sh
 asdf install
 bundle install
-yarn install
+pnpm install
 ```
 (Remember you'll need to run the above commands on an ongoing basis as dependencies are updated.)
 
