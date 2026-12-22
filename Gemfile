@@ -2,7 +2,8 @@
 source "https://rubygems.org", cooldown: 4
 
 gem "archivesspace-client"
-gem "arclight", github: "pulibrary/arclight", tag: "v0.5.0-rails-8"
+# Pin to SHA of v0.5.0-rails-8 tag. Pinning to the tag name causes issues with renovate
+gem "arclight", github: "pulibrary/arclight", ref: "fe2faac31ffb2bdae02fe6eeb9ae241cd3d0d47b"
 gem "blacklight", "~> 7.42"
 gem "blacklight_dynamic_sitemap"
 gem "blacklight_range_limit", "~> 7.1"
