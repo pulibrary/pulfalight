@@ -39,6 +39,16 @@
       "rangeStrategy": "update-lockfile"
     },
     {
+      "description": "Arclight is pinned to a specific tag. Should not be updated.",
+      "matchManagers": [
+        "bundler"
+      ],
+      "matchPackageNames": [
+        "arclight"
+      ],
+      "enabled": false
+    },
+    {
       "matchUpdateTypes": [
         "minor",
         "patch"

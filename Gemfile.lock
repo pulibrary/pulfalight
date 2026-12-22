@@ -1,7 +1,7 @@
 GIT
   remote: https://github.com/pulibrary/arclight.git
   revision: fe2faac31ffb2bdae02fe6eeb9ae241cd3d0d47b
-  tag: v0.5.0-rails-8
+  ref: fe2faac31ffb2bdae02fe6eeb9ae241cd3d0d47b
   specs:
     arclight (0.5.0)
       blacklight (~> 7.2)
