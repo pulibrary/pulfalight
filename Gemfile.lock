@@ -197,7 +197,7 @@ GEM
       msgpack
     datadog-ruby_core_source (3.5.8)
     date (3.6.0)
-    debug (1.13.0)
+    debug (1.13.1)
       irb (~> 1.17)
       reline (>= 0.3.8)
     deprecation (1.1.0)
@@ -761,7 +761,7 @@ GEM
       railties (>= 7.0)
     reverse_markdown (2.1.1)
       nokogiri
-    rexml (3.4.8)
+    rexml (3.4.9)
     rsolr (3.0.0)
       builder (>= 2.1.2)
       faraday (>= 1.0, < 3)
