@@ -202,7 +202,7 @@ importers:
         version: 2.3.0
       serialize-javascript:
         specifier: ^7.0.5
-        version: 7.1.6
+        version: 7.1.7
       vue:
         specifier: ^3.4.21
         version: 3.5.48
@@ -2209,8 +2209,8 @@ packages:
     engines: {node: '>=10'}
     hasBin: true
 
-  serialize-javascript@7.1.6:
-    resolution: {integrity: sha512-ig+UqQwIFgDLXrhdgJBMEvLQ7SwEDlIy7gOdt/7hhqzivcYAbh/VuAtImD0RjEr5UMO2/elTYnurrdMvZOWhRA==}
+  serialize-javascript@7.1.7:
+    resolution: {integrity: sha512-1UgUFZEUwMlyfcBUsxdfjTLgmoOP0WRIdmcMUbolVmy/SuL85kt1KUaz2TepFLrG+May/bOCEae8Cm8zq4RtAQ==}
     engines: {node: '>=20.0.0'}
 
   set-function-length@1.2.2:
@@ -4735,7 +4735,7 @@ snapshots:
 
   semver@7.8.6: {}
 
-  serialize-javascript@7.1.6: {}
+  serialize-javascript@7.1.7: {}
 
   set-function-length@1.2.2:
     dependencies:
